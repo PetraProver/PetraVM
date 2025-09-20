@@ -145,7 +145,10 @@ The project is actively developed. Many instructions are already supported by th
 
 ## License
 
-Licensed under Apache 2.0. See [LICENSE](https://github.com/PetraProver/PetraVM/tree/main/LICENSE).
+This project is dual licensed under your choice of:
+
+- Apache License, Version 2.0 ([LICENSE-APACHE](https://github.com/PetraProver/PetraVM/tree/main/LICENSE-APACHE) or http://www.apache.org/licenses/LICENSE-2.0)
+- MIT License ([LICENSE-MIT](https://github.com/PetraProver/PetraVM/tree/main/LICENSE-MIT) or http://opensource.org/licenses/MIT)
 
 ## Contributing
 
